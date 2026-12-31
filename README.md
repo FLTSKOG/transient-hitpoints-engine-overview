@@ -112,7 +112,9 @@ This project was built in close collaboration with AI tools, and I want to be cl
 - **ChatGPT** acted as a sounding board for architecture, interpretation of results and planning.
 - **I** led the project: the vision, the ideas for its tools and features, the product decisions, and the QA that determined whether each solution worked in practice.
 
-The source code was written by Claude Code, not by me. [Development Approach](docs/DEVELOPMENT_APPROACH.md) describes how we worked, including a feature that passed its automated tests but failed in real use.
+The implementation was AI-assisted rather than hand-written by me. My primary contributions were domain expertise in audio engineering, product design, technical requirements, experimental validation, quality assurance and development direction. I remained responsible for evaluating the proposed solutions against real-world audio production requirements and determining which approaches were suitable for implementation. 
+
+[Development Approach](docs/DEVELOPMENT_APPROACH.md) describes how we worked, including a feature that passed its automated tests but failed in real use.
 
 ## Development status
 
